@@ -1,0 +1,3 @@
+# Large data files
+data/raw/transactions_data.csv
+data/cleaned/master_dataset.csv
